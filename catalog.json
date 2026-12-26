@@ -1,0 +1,493 @@
+{
+  "name": "ipo-skills-library",
+  "description": "IPO 财务、法律及业务撰写与核查技能库（34 个 Agent Skills）",
+  "skillCount": 34,
+  "categories": {
+    "writing": "申报撰写与财务/法律/业务范式",
+    "dd": "尽职调查与穿行核查",
+    "inquiry": "审核问询回复与材料引用",
+    "qc": "申报材料初审与一致性校验",
+    "process": "项目流程与披露信息获取"
+  },
+  "skills": [
+    {
+      "name": "ipo-filing-writing",
+      "path": "skills/ipo-filing-writing",
+      "category": "申报撰写与财务/法律/业务范式",
+      "categoryId": "writing",
+      "version": "5.0.0",
+      "description": "撰写和校对 IPO 申报文件的总入口（招股说明书、招股书、问询回复、落实函回复、上市委问询回复，第五版214家样本规范）。当用户提到“IPO申报”“投行”“申报文件”“招股说明书”“招股书”“审核问询”“问询回复”“落实函”“上市委问询”等提示词，或涉及发行上市申报材料起草、修改、润色、体例搭建、板块定位、披露口径统一时自动引用本技能，并按专题路由调用对应子技能。",
+      "tags": [
+        "IPO",
+        "招股说明书",
+        "申报文件",
+        "第五版"
+      ]
+    },
+    {
+      "name": "ipo-writing-style-diction",
+      "path": "skills/ipo-writing-style-diction",
+      "category": "申报撰写与财务/法律/业务范式",
+      "categoryId": "writing",
+      "version": "5.0.0",
+      "description": "撰写或修改投行申报文件（招股说明书、招股书、问询回复、落实函回复）时的行文风格、措辞梯度、归因话术、免责限定、表格口径与交叉引用规范。当用户提到投行、申报文件、IPO申报、问询回复，或要求润色申报表述、把握措辞强弱、设计披露表格、处理期后数据与多轮交叉引用时自动引用本子技能。",
+      "tags": [
+        "IPO",
+        "行文风格",
+        "措辞梯度",
+        "交叉引用"
+      ]
+    },
+    {
+      "name": "ipo-due-diligence-procedures",
+      "path": "skills/ipo-due-diligence-procedures",
+      "category": "申报撰写与财务/法律/业务范式",
+      "categoryId": "writing",
+      "version": "5.0.0",
+      "description": "撰写或审核投行申报文件与问询回复中的中介机构核查程序、核查意见、收入真实性核查、终端销售穿透、函证异常处理、资金流水核查及监管专项指引对照。当用户提到投行核查、核查程序、核查意见、函证、走访、穿行、终端穿透、资金流水、2-18、5-17、申报文件核查时自动引用本技能。",
+      "tags": [
+        "IPO",
+        "核查程序",
+        "函证走访",
+        "资金流水"
+      ]
+    },
+    {
+      "name": "ipo-finance-revenue-margin",
+      "path": "skills/ipo-finance-revenue-margin",
+      "category": "申报撰写与财务/法律/业务范式",
+      "categoryId": "writing",
+      "version": "5.0.0",
+      "description": "撰写投行申报文件和问询回复中的营业收入、量价拆分、收入确认、总额法/净额法、外销收入、毛利率两因子分解、连环替代、可比公司毛利率对比与敏感性分析。当用户提到收入变动、毛利率、量价拆分、收入确认、单价单位成本、敏感性测算、财务分析或投行申报文件时自动引用。",
+      "tags": [
+        "IPO",
+        "收入确认",
+        "毛利率",
+        "量价拆分"
+      ]
+    },
+    {
+      "name": "ipo-finance-expenses-assets",
+      "path": "skills/ipo-finance-expenses-assets",
+      "category": "申报撰写与财务/法律/业务范式",
+      "categoryId": "writing",
+      "version": "5.0.0",
+      "description": "撰写投行申报文件和问询回复中的销售/管理/研发/财务费用、研发人员与研发领料、应收账款账龄与逾期回款坏账、存货库龄跌价与订单覆盖率、寄售VMI、固定资产转固折旧与产能、商誉减值。当用户提到期间费用、研发费用、应收账款、存货、固定资产、在建工程、商誉减值、财务分析、投行申报文件时自动引用。",
+      "tags": [
+        "IPO",
+        "期间费用",
+        "应收存货",
+        "减值"
+      ]
+    },
+    {
+      "name": "ipo-finance-cash-equity",
+      "path": "skills/ipo-finance-cash-equity",
+      "category": "申报撰写与财务/法律/业务范式",
+      "categoryId": "writing",
+      "version": "5.0.0",
+      "description": "撰写投行申报文件和问询回复中的经营现金流勾稽、净现比背离、票据还原、现金流为负应对与转正预测、偿债能力矩阵、股份支付公允价值与分摊、政府补助经常性损益划分。当用户提到现金流为负、经营现金流、票据贴现背书、股份支付、公允价值分摊、政府补助或投行申报文件财务分析时自动引用。",
+      "tags": [
+        "IPO",
+        "现金流",
+        "股份支付",
+        "政府补助"
+      ]
+    },
+    {
+      "name": "ipo-finance-trends-hot-topics",
+      "path": "skills/ipo-finance-trends-hot-topics",
+      "category": "申报撰写与财务/法律/业务范式",
+      "categoryId": "writing",
+      "version": "5.0.0",
+      "description": "撰写投行申报文件和问询回复时按收入/毛利率/现金流/应收/存货趋势快速匹配归因模板，并应对2025H2-2026近期高频审核关注点（期后业绩下滑2-9、经销商穿透、上市前分红、退市风险、总额净额、高新税收、会计差错等）。当用户提到业绩下滑、期后业绩、上市标准、上市前分红、二次申报差错、近期审核关注点、投行申报文件或问询回复时自动引用。",
+      "tags": [
+        "IPO",
+        "业绩下滑",
+        "期后业绩",
+        "审核热点"
+      ]
+    },
+    {
+      "name": "ipo-finance-boards-industries",
+      "path": "skills/ipo-finance-boards-industries",
+      "category": "申报撰写与财务/法律/业务范式",
+      "categoryId": "writing",
+      "version": "5.0.0",
+      "description": "撰写投行申报文件和问询回复中的主板/创业板/科创板/北交所财务分析差异、板块定位量化论证，以及半导体、生物医药、汽车零部件、军工、航空、消费、化工新材料、仪器仪表、软件互联网、无人机低空经济、石油天然气装备行业的专属财务撰写范式。当用户提到板块定位、创业板三创四新、科创板科创属性、北交所创新特征、行业财务特点、投行申报文件时自动引用。",
+      "tags": [
+        "IPO",
+        "板块定位",
+        "行业财务",
+        "科创属性"
+      ]
+    },
+    {
+      "name": "ipo-nonfinancial-response",
+      "path": "skills/ipo-nonfinancial-response",
+      "category": "申报撰写与财务/法律/业务范式",
+      "categoryId": "writing",
+      "version": "5.0.0",
+      "description": "撰写 IPO 审核问询回复、落实函回复、招股说明书相关章节的非财务专题：实际控制人认定与无实控人、二次申报、关联交易公允性、单一客户依赖、募投项目必要性与募集资金运用、市场空间测算、对赌协议清理、军工脱密披露、高管变动、新三板北交所特殊要件。当用户提到问询回复、非财务问题、实控人、对赌清理、募投项目、关联交易、二次申报、军工脱密、投行、申报文件时自动引用。",
+      "tags": [
+        "IPO",
+        "实控人",
+        "对赌清理",
+        "关联交易"
+      ]
+    },
+    {
+      "name": "ipo-legal-business-writing",
+      "path": "skills/ipo-legal-business-writing",
+      "category": "申报撰写与财务/法律/业务范式",
+      "categoryId": "writing",
+      "version": "1.0.0",
+      "description": "撰写与审核 IPO 招股说明书法律及业务章节（发行人基本情况、业务与技术、公司治理与独立性、其他重要事项）以及法律类、业务类审核问询回复的系统规范。覆盖历史沿革与出资瑕疵、股权代持还原、对赌清理、实控人认定、独立性与同业竞争、关联交易公允性、行政处罚与诉讼、资产权属与知识产权、资质认证，以及行业政策、市场空间、竞争地位、核心技术、经营模式、客户供应商与 8 类行业回复范式。当用户提到 IPO 法律部分、业务与技术、法律问询、业务问询、历史沿革、股权代持、对赌协议、同业竞争论证或关联交易公允性时加载本技能，并与 ipo-filing-writing 主体系联用。",
+      "tags": [
+        "IPO",
+        "法律业务",
+        "业务与技术",
+        "独立性"
+      ]
+    },
+    {
+      "name": "dd-checklist-ipo",
+      "path": "skills/dd-checklist-ipo",
+      "category": "尽职调查与穿行核查",
+      "categoryId": "dd",
+      "version": "1.0.0",
+      "description": "生成覆盖业务、财务、法律等领域的 IPO 尽职调查问题清单，并按核查模块拆解问题优先级、所需资料与访谈对象。当用户需要制定 IPO 尽调清单、访谈提纲、进场核查计划或尽调资料需求列表时使用。",
+      "tags": [
+        "IPO",
+        "尽调，问题清单，尽职调查",
+        "尽调清单",
+        "业务财务法律"
+      ]
+    },
+    {
+      "name": "due-diligence-question-list-assistant",
+      "path": "skills/due-diligence-question-list-assistant",
+      "category": "尽职调查与穿行核查",
+      "categoryId": "dd",
+      "version": "1.0.0",
+      "description": "设计结构化尽职调查问题清单与访谈提纲，覆盖管理层问答、业务核查、财务核查、法务尽调以及客户/供应商访谈。当用户需要把模糊尽调目标拆解为可执行问题框架、管理层问答口径或访谈提纲时使用。",
+      "tags": [
+        "IPO",
+        "访谈提纲",
+        "问题拆解"
+      ]
+    },
+    {
+      "name": "dd-interview-minutes",
+      "path": "skills/dd-interview-minutes",
+      "category": "尽职调查与穿行核查",
+      "categoryId": "dd",
+      "version": "1.0.0",
+      "description": "将尽调访谈录音转写稿或零散笔记整理为规范访谈纪要，提炼关键事实、存疑问题与后续核查行动并分类归档。当用户需要整理管理层/客户/供应商访谈纪要、提取访谈要点或形成尽调访谈底稿时使用。",
+      "tags": [
+        "IPO",
+        "访谈纪要",
+        "录音整理"
+      ]
+    },
+    {
+      "name": "history-verification",
+      "path": "skills/history-verification",
+      "category": "尽职调查与穿行核查",
+      "categoryId": "dd",
+      "version": "1.0.0",
+      "description": "核验拟上市企业历史沿革的完整性、合法合规性及信息披露准确性，覆盖历次增资股权转让、出资瑕疵、代持还原与国资/集体资产变动。当用户需要核查工商沿革、出资程序或历史沿革披露一致性时使用。",
+      "tags": [
+        "IPO",
+        "历史沿革，股权变更，合规核验",
+        "历史沿革",
+        "股权变动",
+        "出资合规"
+      ]
+    },
+    {
+      "name": "equity-structure-analysis",
+      "path": "skills/equity-structure-analysis",
+      "category": "尽职调查与穿行核查",
+      "categoryId": "dd",
+      "version": "1.0.0",
+      "description": "梳理发行人股权结构并穿透核查股东背景，识别股权代持、突击入股、特殊权利安排（对赌/回购/优先权）及控制权稳定性风险。当用户需要绘制股权穿透图、分析股东适格性或排查特殊股东权利条款时使用。",
+      "tags": [
+        "IPO",
+        "股权结构，股东核查，代持识别",
+        "股权穿透",
+        "股份代持",
+        "特殊权利"
+      ]
+    },
+    {
+      "name": "competition-analysis",
+      "path": "skills/competition-analysis",
+      "category": "尽职调查与穿行核查",
+      "categoryId": "dd",
+      "version": "1.0.0",
+      "description": "梳理控股股东、实际控制人控制的其他企业及关联方业务，从产品、用途、工艺、客户渠道等维度识别同业竞争并设计解决路径。当用户需要排查同业竞争、论证不构成重大不利影响的同业竞争或拟定资产注入/业务切割方案时使用。",
+      "tags": [
+        "IPO",
+        "同业竞争，关联方，业务独立性",
+        "同业竞争",
+        "关联方",
+        "业务独立性"
+      ]
+    },
+    {
+      "name": "related-party-transaction-scan",
+      "path": "skills/related-party-transaction-scan",
+      "category": "尽职调查与穿行核查",
+      "categoryId": "dd",
+      "version": "1.0.0",
+      "description": "扫描识别潜在关联方与关联交易，核查关联交易披露的完整性、定价公允性、商业必要性及是否存在利益输送或关联交易非关联化。当用户需要建立关联方清单、比对交易对手重合或论证关联交易公允性时使用。",
+      "tags": [
+        "IPO",
+        "关联交易，关联方，公允性",
+        "关联方识别",
+        "公允性",
+        "利益输送"
+      ]
+    },
+    {
+      "name": "ipo-walkthrough-testing",
+      "path": "skills/ipo-walkthrough-testing",
+      "category": "尽职调查与穿行核查",
+      "categoryId": "dd",
+      "version": "1.0.0",
+      "description": "对收入或采购穿行测试底稿（合同、出库单、运单、验收单、发票、回款凭证等影印件）进行 OCR 辅助识别、单据链对应、日期/数量/型号/金额勾稽及差异分级，输出可复核的穿行核查底稿。当用户提到穿行测试、穿行核查、单据核对、前十大收入真实性核查时使用。",
+      "tags": [
+        "IPO",
+        "穿行测试",
+        "单据勾稽",
+        "收入真实性"
+      ]
+    },
+    {
+      "name": "regulatory-inquiry-response-ipo",
+      "path": "skills/regulatory-inquiry-response-ipo",
+      "category": "审核问询回复与材料引用",
+      "categoryId": "inquiry",
+      "version": "1.0.0",
+      "description": "统筹 IPO 审核问询回复、落实函回复及上市委问询回复的项目推进：拆解问题、划分保荐人/律师/会计师责任、组织核查材料清单与进度跟踪。当用户需要搭建整轮问询回复框架、分工台账或材料组织方案时使用，正文撰写配合 ipo-filing-writing 体系。",
+      "tags": [
+        "IPO",
+        "问询统筹",
+        "落实函",
+        "上市委问询"
+      ]
+    },
+    {
+      "name": "inquiry-material-citation",
+      "path": "skills/inquiry-material-citation",
+      "category": "审核问询回复与材料引用",
+      "categoryId": "inquiry",
+      "version": "1.0.0",
+      "description": "规范 IPO 问询回复中的底稿证据与外部资料引用，统一引用编号、文件名、页码/章节及索引格式，确保每项结论可追溯。当用户需要为问询回复添加底稿索引、核对引用一致性或整理核查证据链时使用。",
+      "tags": [
+        "IPO",
+        "底稿索引",
+        "证据链",
+        "引用规范"
+      ]
+    },
+    {
+      "name": "inquiry-question-classifier",
+      "path": "skills/inquiry-question-classifier",
+      "category": "审核问询回复与材料引用",
+      "categoryId": "inquiry",
+      "version": "1.0.0",
+      "description": "对交易所 IPO 审核问询问题按财务、法律、业务、募投等专题智能分类，识别核心关注点与风险等级，划分保荐机构、律师、会计师回复责任及优先级。当用户收到问询函需要拆解问题清单、统计专题分布或制定回复分工时使用。",
+      "tags": [
+        "IPO",
+        "问题分类",
+        "责任划分",
+        "优先级"
+      ]
+    },
+    {
+      "name": "ipo-material-precheck-assistant",
+      "path": "skills/ipo-material-precheck-assistant",
+      "category": "申报材料初审与一致性校验",
+      "categoryId": "qc",
+      "version": "1.0.0",
+      "description": "IPO 申报材料综合初审入口：对招股说明书、申报稿、问询函回复、法律意见书等文本进行完整性、一致性、风险披露与表述合规自查，输出分级问题清单与修改建议。当用户提供申报材料问“有没有问题/帮我看看”、准备提交前质检或整理初审意见时使用。",
+      "tags": [
+        "IPO",
+        "材料初审",
+        "自查清单",
+        "综合质检"
+      ]
+    },
+    {
+      "name": "ipo-material-precheck-checklist",
+      "path": "skills/ipo-material-precheck-checklist",
+      "category": "申报材料初审与一致性校验",
+      "categoryId": "qc",
+      "version": "1.0.0",
+      "description": "对照 IPO 申报要求系统检查申请文件清单的齐备性，识别缺失文件、版本不符或签署盖章遗漏并生成补正建议。当用户需要核对申报材料目录、检查受理必备文件或编制文件补正清单时使用。",
+      "tags": [
+        "IPO",
+        "文件清单，初审，合规检查",
+        "申报清单",
+        "文件齐备性"
+      ]
+    },
+    {
+      "name": "ipo-material-precheck-completeness",
+      "path": "skills/ipo-material-precheck-completeness",
+      "category": "申报材料初审与一致性校验",
+      "categoryId": "qc",
+      "version": "1.0.0",
+      "description": "检查招股说明书各章节及必备披露事项的完整性，对照信息披露格式准则识别缺章少节、未响应披露项或模板占位残留。当用户需要核对招股书章节齐备性、检查格式准则覆盖情况时使用。",
+      "tags": [
+        "IPO",
+        "招股书，章节检查，信息披露",
+        "招股书章节",
+        "披露完整性"
+      ]
+    },
+    {
+      "name": "ipo-material-precheck-consistency",
+      "path": "skills/ipo-material-precheck-consistency",
+      "category": "申报材料初审与一致性校验",
+      "categoryId": "qc",
+      "version": "1.0.0",
+      "description": "交叉核对招股说明书、审计报告、法律意见书及问询回复中的关键财务数据、股权信息与重大事项表述，定位勾稽差异与口径冲突。当用户提到不同文件数据对不上、跨章节数字不一致或需要专项一致性核查时使用。",
+      "tags": [
+        "IPO",
+        "财务数据，一致性检查，数据核对",
+        "跨文件核对",
+        "财务一致性"
+      ]
+    },
+    {
+      "name": "ipo-material-precheck-investment-project",
+      "path": "skills/ipo-material-precheck-investment-project",
+      "category": "申报材料初审与一致性校验",
+      "categoryId": "qc",
+      "version": "1.0.0",
+      "description": "检查募投项目的合规性、必要性与可行性论证及信息披露完整性，覆盖备案环评、用地、投资测算、产能消化与募集资金投向。当用户需要初审募投章节、核查募投手续或评估募投披露充分性时使用。",
+      "tags": [
+        "IPO",
+        "募投项目，可行性，合规检查",
+        "募投项目",
+        "募投合规",
+        "产能消化"
+      ]
+    },
+    {
+      "name": "ipo-material-precheck-risk-disclosure",
+      "path": "skills/ipo-material-precheck-risk-disclosure",
+      "category": "申报材料初审与一致性校验",
+      "categoryId": "qc",
+      "version": "1.0.0",
+      "description": "检查招股说明书风险因素披露的完整性、针对性与重大性排序，识别模板化套话、弱化风险表述及披露不充分事项。当用户需要审查风险因素章节、提炼公司特有风险或补充风险揭示时使用。",
+      "tags": [
+        "IPO",
+        "风险因素，信息披露，风险提示",
+        "风险因素",
+        "重大性",
+        "针对性"
+      ]
+    },
+    {
+      "name": "prospectus-chapter-check",
+      "path": "skills/prospectus-chapter-check",
+      "category": "申报材料初审与一致性校验",
+      "categoryId": "qc",
+      "version": "1.0.0",
+      "description": "全面检查招股说明书各章节内容的完整性、准确性和合规性，从章节结构、数据勾稽、法规引用与文字体例维度输出问题定位与修订建议。当用户需要逐章审阅招股书质量、做申报前通稿检查时使用。",
+      "tags": [
+        "IPO",
+        "招股书，章节检查，信息披露",
+        "招股书检查",
+        "合规披露",
+        "章节质检"
+      ]
+    },
+    {
+      "name": "fundraising-doc-comparison-prospectus",
+      "path": "skills/fundraising-doc-comparison-prospectus",
+      "category": "申报材料初审与一致性校验",
+      "categoryId": "qc",
+      "version": "1.0.0",
+      "description": "对比招股说明书中募集资金运用章节与其他申报文件（可研、备案文件、发行保荐书、问询回复等）的一致性，核对项目名称、金额、投资构成与建设周期。当用户需要核对招股书募投口径与其他材料是否冲突时使用。",
+      "tags": [
+        "IPO",
+        "募投资金，文件对比，一致性",
+        "募投一致性",
+        "招股书比对"
+      ]
+    },
+    {
+      "name": "fundraising-doc-comparison-legal-opinion",
+      "path": "skills/fundraising-doc-comparison-legal-opinion",
+      "category": "申报材料初审与一致性校验",
+      "categoryId": "qc",
+      "version": "1.0.0",
+      "description": "对比法律意见书中募投项目土地、备案、环评等合规性表述与招股说明书披露口径的一致性，识别程序瑕疵表述冲突或遗漏。当用户需要交叉核对律师募投意见与招股书募投章节时使用。",
+      "tags": [
+        "IPO",
+        "法律意见书，募投资金，文件对比",
+        "法律意见书",
+        "募投比对"
+      ]
+    },
+    {
+      "name": "fundraising-doc-comparison-inquiry-response",
+      "path": "skills/fundraising-doc-comparison-inquiry-response",
+      "category": "申报材料初审与一致性校验",
+      "categoryId": "qc",
+      "version": "1.0.0",
+      "description": "对比问询回复中募投项目相关回复与招股说明书披露的一致性，重点核对投资明细、建设进度、产能规划与效益测算口径。当用户需要检查募投专项问询回复与招股书或前期回复是否矛盾时使用。",
+      "tags": [
+        "IPO",
+        "问询回复，募投资金，文件对比",
+        "问询回复",
+        "募投核对"
+      ]
+    },
+    {
+      "name": "filing-version-management",
+      "path": "skills/filing-version-management",
+      "category": "项目流程与披露信息获取",
+      "categoryId": "process",
+      "version": "1.0.0",
+      "description": "管理 IPO 申报材料的版本演进，对比不同申报稿/回复稿的差异，追踪修订位置并生成版本更新说明与一致性核对清单。当用户需要整理多轮申报材料版本、撰写修订对照表或核查全套文件版本统一时使用。",
+      "tags": [
+        "IPO",
+        "版本管理",
+        "修订对照"
+      ]
+    },
+    {
+      "name": "ib-co-signing-summary",
+      "path": "skills/ib-co-signing-summary",
+      "category": "项目流程与披露信息获取",
+      "categoryId": "process",
+      "version": "1.0.0",
+      "description": "生成投行内部立项、质控、内核等会签文件摘要，汇总各部门及委员意见、跟踪会签决议落实与待办事项。当用户需要整理投行会签意见、提炼内核关注点或编制会签进度台账时使用。",
+      "tags": [
+        "IPO",
+        "投行会签",
+        "内核质控"
+      ]
+    },
+    {
+      "name": "cninfo-disclosure",
+      "path": "skills/cninfo-disclosure",
+      "category": "项目流程与披露信息获取",
+      "categoryId": "process",
+      "version": "1.0.0",
+      "description": "下载 A 股/港股上市公司定期报告、IPO 招股说明书原文及券商研报清单：财报与招股书走巨潮资讯网，港股走披露易，研报走东方财富。自动筛选正本并排除摘要/更正版本，当用户需要下载财报、招股书 PDF、公告原文或查询研报清单时使用。",
+      "tags": [
+        "IPO",
+        "巨潮资讯",
+        "公告下载",
+        "招股书下载"
+      ]
+    }
+  ]
+}
